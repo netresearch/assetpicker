@@ -1,8 +1,10 @@
 # AssetPicker
 
+> [!IMPORTANT]
+> This project is no longer maintained. Existing releases remain available, but no further updates or security fixes are planned.
+
 AssetPicker is a free asset / file picker for web application interfaces. A file abstraction layer lets **adapters** connect to any remote storage — GitHub, Google Drive, EnterMediaDB, cloud storages, or a custom backend — and it handles hierarchical (folder) as well as associative (search/category) stores. You embed it in your app, the user picks an asset in a modal, and your app receives the picked asset.
 
-### ▶ [Try the demo](https://netresearch.github.io/assetpicker)
 
 - [How it works](#how-it-works)
 - [Install & build](#install--build)
@@ -187,7 +189,7 @@ docker compose up -d      # nginx + php serving proxy.php
 
 - App source: `app/src/` (SFCs, models, adapters, i18n, http).
 - Tests: `app/tests/` (Vitest + @vue/test-utils) — `bun run test`.
-- The demo (`app/index.html` + `app/src/main.js`) is deployed to GitHub Pages from CI (`.github/workflows/pages.yml`); the build output is not committed.
+- The demo source remains available in `app/index.html` and `app/src/main.js`.
 
 ## License
 
